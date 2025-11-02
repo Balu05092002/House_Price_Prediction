@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Prediction</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #007bff, #00c6ff);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #007bff;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+            outline: none;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 12px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🏡 House Price Prediction</h1>
+    <form action="/predict" method="POST">
+        <input type="number" name="lot_area" placeholder="Lot Area (sq ft)" required>
+        <input type="number" name="overall_qual" placeholder="Overall Quality (1-10)" required>
+        <input type="number" name="year_built" placeholder="Year Built" required>
+        <input type="number" name="total_bsmt" placeholder="Total Basement (sq ft)" required>
+        <input type="number" name="gr_liv" placeholder="Living Area (sq ft)" required>
+        <input type="number" name="full_bath" placeholder="Full Bathrooms" required>
+        <input type="number" name="bedrooms" placeholder="Bedrooms Above Ground" required>
+        <input type="number" name="garage" placeholder="Garage Cars" required>
+        <button type="submit">Predict Price</button>
+    </form>
+</div>
+
+</body>
+</html>
